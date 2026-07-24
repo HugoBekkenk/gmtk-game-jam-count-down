@@ -1,0 +1,302 @@
+[gd_scene format=3 uid="uid://bwisjtxdnlqa7"]
+
+[ext_resource type="Script" uid="uid://bsxdpvisl6w5g" path="res://scripts/enemy.gd" id="0_enemy_script"]
+[ext_resource type="Texture2D" uid="uid://chm26imngulhv" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_1.png" id="1_tphtu"]
+[ext_resource type="Texture2D" uid="uid://cbtbnddd20ycs" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_2.png" id="2_xoae0"]
+[ext_resource type="Texture2D" uid="uid://nhxr2ao62mtx" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_3.png" id="3_1wya7"]
+[ext_resource type="Texture2D" uid="uid://bwyon3v8ep7ra" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_4.png" id="4_i78ob"]
+[ext_resource type="Texture2D" uid="uid://cexubc4ma6oho" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_5.png" id="5_b55u5"]
+[ext_resource type="Texture2D" uid="uid://b806b7j5bjkcj" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_6.png" id="6_uc18t"]
+[ext_resource type="Texture2D" uid="uid://lqvl53aw4rl7" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_7.png" id="7_0i4fg"]
+[ext_resource type="Texture2D" uid="uid://m83f5fycqg0x" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_8.png" id="8_6vfmo"]
+[ext_resource type="Texture2D" uid="uid://de7fugn8tlxjk" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_9.png" id="9_r8ox1"]
+[ext_resource type="Texture2D" uid="uid://h45ty1boh0aq" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_10.png" id="10_l1el4"]
+[ext_resource type="Texture2D" uid="uid://cwwglo6v5kb6u" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_11.png" id="11_ecxjq"]
+[ext_resource type="Texture2D" uid="uid://c33svw1tqje20" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_12.png" id="12_lajfe"]
+[ext_resource type="Texture2D" uid="uid://brn1rqqd6w58a" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_13.png" id="13_osgdo"]
+[ext_resource type="Texture2D" uid="uid://bxlksct55s0im" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_14.png" id="14_6qn84"]
+[ext_resource type="Texture2D" uid="uid://ch1hc631euia7" path="res://assets/sprites/enemies/boss/03_demon_cleave/demon_cleave_15.png" id="15_ln60v"]
+[ext_resource type="Texture2D" uid="uid://brkua4dqk3vlp" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_1.png" id="16_g5neu"]
+[ext_resource type="Texture2D" uid="uid://dyqal7yljbt33" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_2.png" id="17_b525p"]
+[ext_resource type="Texture2D" uid="uid://dhmo41qr0aiif" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_3.png" id="18_4wjth"]
+[ext_resource type="Texture2D" uid="uid://bxv60gp1sv23" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_4.png" id="19_ib0dk"]
+[ext_resource type="Texture2D" uid="uid://snnfotpdqmfl" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_5.png" id="20_k5bxm"]
+[ext_resource type="Texture2D" uid="uid://dggmwngepi6yl" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_6.png" id="21_e0go2"]
+[ext_resource type="Texture2D" uid="uid://d0anr1ictk2an" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_7.png" id="22_icamf"]
+[ext_resource type="Texture2D" uid="uid://b0bc36m8xvnkh" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_8.png" id="23_qvw2j"]
+[ext_resource type="Texture2D" uid="uid://d2gcakcm67dkl" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_9.png" id="24_kffk7"]
+[ext_resource type="Texture2D" uid="uid://cqiyrwnvu8210" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_10.png" id="25_e2fsw"]
+[ext_resource type="Texture2D" uid="uid://bur01jahn73qg" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_11.png" id="26_bxgcl"]
+[ext_resource type="Texture2D" uid="uid://c4wmalckn2gv8" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_12.png" id="27_qbor3"]
+[ext_resource type="Texture2D" uid="uid://br00sd1ia4lcr" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_13.png" id="28_6sve4"]
+[ext_resource type="Texture2D" uid="uid://bywgfxw5w6k0j" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_14.png" id="29_h7ql4"]
+[ext_resource type="Texture2D" uid="uid://5o0hvlb6xc1r" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_15.png" id="30_b3q3v"]
+[ext_resource type="Texture2D" uid="uid://cdn3cyomcybtc" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_16.png" id="31_c0bne"]
+[ext_resource type="Texture2D" uid="uid://b6d6828uoan0" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_17.png" id="32_tms16"]
+[ext_resource type="Texture2D" uid="uid://b5xdwkb0m4hom" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_18.png" id="33_a7mj6"]
+[ext_resource type="Texture2D" uid="uid://q6j2sm3th6f4" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_19.png" id="34_vu5x8"]
+[ext_resource type="Texture2D" uid="uid://dlyq8dljrlogq" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_20.png" id="35_3uowd"]
+[ext_resource type="Texture2D" uid="uid://quy4ph7yvkp1" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_21.png" id="36_7xi2k"]
+[ext_resource type="Texture2D" uid="uid://bxps3lii1flw1" path="res://assets/sprites/enemies/boss/05_demon_death/demon_death_22.png" id="37_tusbv"]
+[ext_resource type="Texture2D" uid="uid://ivm77iie1vif" path="res://assets/sprites/enemies/boss/01_demon_idle/demon_idle_1.png" id="38_ghvdm"]
+[ext_resource type="Texture2D" uid="uid://b1ulonhfuxr14" path="res://assets/sprites/enemies/boss/01_demon_idle/demon_idle_2.png" id="39_qg24w"]
+[ext_resource type="Texture2D" uid="uid://dr8trxuy7yusg" path="res://assets/sprites/enemies/boss/01_demon_idle/demon_idle_3.png" id="40_f04bq"]
+[ext_resource type="Texture2D" uid="uid://clxfmnxr785ni" path="res://assets/sprites/enemies/boss/01_demon_idle/demon_idle_4.png" id="41_eedn1"]
+[ext_resource type="Texture2D" uid="uid://civhvn7cyddme" path="res://assets/sprites/enemies/boss/01_demon_idle/demon_idle_5.png" id="42_f11n4"]
+[ext_resource type="Texture2D" uid="uid://8jjlqjkohxwu" path="res://assets/sprites/enemies/boss/01_demon_idle/demon_idle_6.png" id="43_frdjm"]
+[ext_resource type="Texture2D" uid="uid://b3q8wg5eo43dh" path="res://assets/sprites/enemies/boss/04_demon_take_hit/demon_take_hit_1.png" id="44_jdjfa"]
+[ext_resource type="Texture2D" uid="uid://wlv4qfunns57" path="res://assets/sprites/enemies/boss/04_demon_take_hit/demon_take_hit_2.png" id="45_bdveb"]
+[ext_resource type="Texture2D" uid="uid://b2mkqsr5xpepp" path="res://assets/sprites/enemies/boss/04_demon_take_hit/demon_take_hit_3.png" id="46_2omki"]
+[ext_resource type="Texture2D" uid="uid://ca05rofev4yyk" path="res://assets/sprites/enemies/boss/04_demon_take_hit/demon_take_hit_4.png" id="47_1xh53"]
+[ext_resource type="Texture2D" uid="uid://bflqnl5p5v3go" path="res://assets/sprites/enemies/boss/04_demon_take_hit/demon_take_hit_5.png" id="48_wleaa"]
+[ext_resource type="Texture2D" uid="uid://cvi0oxmfq43c0" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_1.png" id="49_3ayi4"]
+[ext_resource type="Texture2D" uid="uid://bf73owb0n7cuf" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_2.png" id="50_qrw7d"]
+[ext_resource type="Texture2D" uid="uid://17mnris2p0yr" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_3.png" id="51_ioxv0"]
+[ext_resource type="Texture2D" uid="uid://cjl2wwe262hno" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_4.png" id="52_lfwtc"]
+[ext_resource type="Texture2D" uid="uid://dy2mw8k37r681" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_5.png" id="53_2avii"]
+[ext_resource type="Texture2D" uid="uid://bjtrajwbmy1kf" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_6.png" id="54_dni0v"]
+[ext_resource type="Texture2D" uid="uid://bov1pu1uj2r4q" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_7.png" id="55_fseki"]
+[ext_resource type="Texture2D" uid="uid://kwlmexfxp0aw" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_8.png" id="56_460a1"]
+[ext_resource type="Texture2D" uid="uid://bijjdrmxggaak" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_9.png" id="57_5f543"]
+[ext_resource type="Texture2D" uid="uid://bfpi6upxpl3nb" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_10.png" id="58_5un14"]
+[ext_resource type="Texture2D" uid="uid://l1sl2uhrk75d" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_11.png" id="59_5k1be"]
+[ext_resource type="Texture2D" uid="uid://cnumwalq4s5fc" path="res://assets/sprites/enemies/boss/02_demon_walk/demon_walk_12.png" id="60_sn68l"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4dtfh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tphtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xoae0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1wya7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i78ob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_b55u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_uc18t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0i4fg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6vfmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_r8ox1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_l1el4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ecxjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lajfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_osgdo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6qn84")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ln60v")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_g5neu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_b525p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4wjth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ib0dk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_k5bxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_e0go2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_icamf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_qvw2j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_kffk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_e2fsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_bxgcl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_qbor3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_6sve4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_h7ql4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_b3q3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_c0bne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_tms16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_a7mj6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_vu5x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_3uowd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_7xi2k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_tusbv")
+}],
+"loop": false,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_ghvdm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_qg24w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_f04bq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_eedn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_f11n4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_frdjm")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_jdjfa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_bdveb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_2omki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_1xh53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_wleaa")
+}],
+"loop": false,
+"name": &"take_hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("49_3ayi4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_qrw7d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ioxv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_lfwtc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_2avii")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_dni0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_fseki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_460a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_5f543")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_5un14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5k1be")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_sn68l")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ygoly"]
+radius = 24.0
+height = 74.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
+size = Vector2(52, 40)
+
+[node name="Boss" type="CharacterBody2D" unique_id=133862191 groups=["enemies"]]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("0_enemy_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=492624571]
+position = Vector2(0, -45)
+sprite_frames = SubResource("SpriteFrames_4dtfh")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.6798369
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1598325385]
+shape = SubResource("CapsuleShape2D_ygoly")
+
+[node name="AttackHitbox" type="Area2D" parent="." unique_id=641938653]
+position = Vector2(60, 12.52)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=1043890309]
+shape = SubResource("RectangleShape2D_hitbox")
+disabled = true
